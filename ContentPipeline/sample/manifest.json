@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "minimumAppVersion": "1.0.0",
+  "url": "REPLACE_WITH_PUBLIC_URL_TO_pack-v2.json",
+  "sha256": "193a6032a33f56f3ede0e1872d567a7ed069b1d38c9bc01a1e688424beb743f0",
+  "publishedAt": "2026-07-19T00:00:00Z",
+  "sentenceCount": 53,
+  "notes": "Sample pack: bundled 50 + 3 online sentences"
+}

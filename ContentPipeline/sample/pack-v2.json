@@ -1,0 +1,914 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 2,
+  "sentences": [
+    {
+      "id": "comfort_0001",
+      "english": "You don't have to figure everything out today.",
+      "chinese": "你不必今天就把所有事情都想明白。",
+      "category": "comfort",
+      "difficulty": "A2",
+      "phrase": "figure out",
+      "phraseMeaning": "弄明白；解决",
+      "example": "I'll figure it out tomorrow.",
+      "exampleChinese": "我明天再想办法。",
+      "smallEligible": false,
+      "tags": [
+        "gentle",
+        "workday"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "comfort_0002",
+      "english": "You can take your time.",
+      "chinese": "你可以慢慢来。",
+      "category": "comfort",
+      "difficulty": "A1",
+      "phrase": "take your time",
+      "phraseMeaning": "不着急；慢慢来",
+      "example": "Take your time with the reply.",
+      "exampleChinese": "回复的时候不着急。",
+      "smallEligible": true,
+      "tags": [
+        "gentle"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "comfort_0003",
+      "english": "It's okay to rest without earning it.",
+      "chinese": "休息不必先证明自己配得上。",
+      "category": "comfort",
+      "difficulty": "B1",
+      "phrase": "without earning it",
+      "phraseMeaning": "不必先挣到资格",
+      "example": "You can rest without earning it.",
+      "exampleChinese": "你可以休息，不必先挣到资格。",
+      "smallEligible": false,
+      "tags": [
+        "rest"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "comfort_0004",
+      "english": "Soft days still count.",
+      "chinese": "温柔的日子也算数。",
+      "category": "comfort",
+      "difficulty": "A2",
+      "phrase": "still count",
+      "phraseMeaning": "仍然算数/有意义",
+      "example": "Quiet progress still counts.",
+      "exampleChinese": "安静的进步也算数。",
+      "smallEligible": true,
+      "tags": [
+        "gentle"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "comfort_0005",
+      "english": "You are allowed to start again quietly.",
+      "chinese": "你被允许安静地重新开始。",
+      "category": "comfort",
+      "difficulty": "B1",
+      "phrase": "start again",
+      "phraseMeaning": "重新开始",
+      "example": "I can start again tomorrow.",
+      "exampleChinese": "我明天可以重新开始。",
+      "smallEligible": false,
+      "tags": [
+        "reset"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "comfort_0006",
+      "english": "Be kind to the version of you that is learning.",
+      "chinese": "善待正在学习中的那个自己。",
+      "category": "comfort",
+      "difficulty": "B1",
+      "phrase": "be kind to",
+      "phraseMeaning": "善待",
+      "example": "Be kind to yourself today.",
+      "exampleChinese": "今天对自己温柔一点。",
+      "smallEligible": false,
+      "tags": [
+        "self"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "comfort_0007",
+      "english": "Not every feeling needs a fix.",
+      "chinese": "不是每种心情都需要被修好。",
+      "category": "comfort",
+      "difficulty": "A2",
+      "phrase": "needs a fix",
+      "phraseMeaning": "需要被解决/修好",
+      "example": "This feeling doesn't need a fix.",
+      "exampleChinese": "这种心情不必硬修。",
+      "smallEligible": true,
+      "tags": [
+        "gentle"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "daily_0001",
+      "english": "I'll figure it out.",
+      "chinese": "我会想办法的。",
+      "category": "daily",
+      "difficulty": "A2",
+      "phrase": "figure it out",
+      "phraseMeaning": "想办法解决",
+      "example": "Don't worry, I'll figure it out.",
+      "exampleChinese": "别担心，我会搞定的。",
+      "smallEligible": true,
+      "tags": [
+        "everyday"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "daily_0002",
+      "english": "That works for me.",
+      "chinese": "这样对我来说可以。",
+      "category": "daily",
+      "difficulty": "A1",
+      "phrase": "works for me",
+      "phraseMeaning": "对我合适/可以",
+      "example": "Friday works for me.",
+      "exampleChinese": "周五对我合适。",
+      "smallEligible": true,
+      "tags": [
+        "everyday"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "daily_0003",
+      "english": "Let me get back to you on that.",
+      "chinese": "这件事我回头再答复你。",
+      "category": "daily",
+      "difficulty": "B1",
+      "phrase": "get back to you",
+      "phraseMeaning": "回头答复",
+      "example": "Can I get back to you later?",
+      "exampleChinese": "我能稍后再回复你吗？",
+      "smallEligible": false,
+      "tags": [
+        "polite"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "daily_0004",
+      "english": "I needed that more than I thought.",
+      "chinese": "我比自己想的更需要这个。",
+      "category": "daily",
+      "difficulty": "B1",
+      "phrase": "more than I thought",
+      "phraseMeaning": "比想象中更…",
+      "example": "I needed the walk more than I thought.",
+      "exampleChinese": "散步比我想的更有用。",
+      "smallEligible": false,
+      "tags": [
+        "everyday"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "daily_0005",
+      "english": "One thing at a time.",
+      "chinese": "一次只做一件事。",
+      "category": "daily",
+      "difficulty": "A1",
+      "phrase": "one thing at a time",
+      "phraseMeaning": "一件一件来",
+      "example": "Let's do one thing at a time.",
+      "exampleChinese": "我们一件一件来。",
+      "smallEligible": true,
+      "tags": [
+        "focus"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "daily_0006",
+      "english": "I might be a little late.",
+      "chinese": "我可能会晚一点。",
+      "category": "daily",
+      "difficulty": "A2",
+      "phrase": "a little late",
+      "phraseMeaning": "稍微晚一点",
+      "example": "Sorry, I might be a little late.",
+      "exampleChinese": "抱歉，我可能会晚一点。",
+      "smallEligible": true,
+      "tags": [
+        "everyday"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "daily_0007",
+      "english": "That makes sense.",
+      "chinese": "这样说得通。",
+      "category": "daily",
+      "difficulty": "A2",
+      "phrase": "makes sense",
+      "phraseMeaning": "说得通；合理",
+      "example": "Yeah, that makes sense.",
+      "exampleChinese": "嗯，这样合理。",
+      "smallEligible": true,
+      "tags": [
+        "everyday"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "daily_0008",
+      "english": "I lost track of time.",
+      "chinese": "我忘了时间。",
+      "category": "daily",
+      "difficulty": "A2",
+      "phrase": "lost track of time",
+      "phraseMeaning": "忘记时间/没注意时间",
+      "example": "Sorry, I lost track of time.",
+      "exampleChinese": "抱歉，我忘了时间。",
+      "smallEligible": true,
+      "tags": [
+        "everyday"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "work_0001",
+      "english": "Let's keep it simple.",
+      "chinese": "我们简单一点就好。",
+      "category": "work",
+      "difficulty": "A2",
+      "phrase": "keep it simple",
+      "phraseMeaning": "保持简单",
+      "example": "For now, let's keep it simple.",
+      "exampleChinese": "眼下我们先简单做。",
+      "smallEligible": true,
+      "tags": [
+        "meeting"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "work_0002",
+      "english": "Happy to take a first pass.",
+      "chinese": "我可以先出一版草稿。",
+      "category": "work",
+      "difficulty": "B1",
+      "phrase": "first pass",
+      "phraseMeaning": "第一轮/初稿",
+      "example": "I'll do a first pass tonight.",
+      "exampleChinese": "我今晚先做一版。",
+      "smallEligible": true,
+      "tags": [
+        "meeting"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "work_0003",
+      "english": "Can we circle back on this tomorrow?",
+      "chinese": "这件事我们明天再回头看可以吗？",
+      "category": "work",
+      "difficulty": "B1",
+      "phrase": "circle back",
+      "phraseMeaning": "回头再讨论",
+      "example": "Let's circle back after lunch.",
+      "exampleChinese": "午饭后再回头聊。",
+      "smallEligible": false,
+      "tags": [
+        "meeting"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "work_0004",
+      "english": "I want to make sure we're aligned.",
+      "chinese": "我想确认我们理解一致。",
+      "category": "work",
+      "difficulty": "B1",
+      "phrase": "make sure we're aligned",
+      "phraseMeaning": "确保达成一致",
+      "example": "Before we ship, I want to make sure we're aligned.",
+      "exampleChinese": "上线前我想确认大家一致。",
+      "smallEligible": false,
+      "tags": [
+        "meeting"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "work_0005",
+      "english": "What's the smallest useful next step?",
+      "chinese": "最小且有用的下一步是什么？",
+      "category": "work",
+      "difficulty": "B1",
+      "phrase": "next step",
+      "phraseMeaning": "下一步",
+      "example": "What's our next step?",
+      "exampleChinese": "我们的下一步是什么？",
+      "smallEligible": false,
+      "tags": [
+        "focus"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "work_0006",
+      "english": "I'll send a short update by EOD.",
+      "chinese": "我今天下班前发一则简短更新。",
+      "category": "work",
+      "difficulty": "B2",
+      "phrase": "by EOD",
+      "phraseMeaning": "在今天结束前（end of day）",
+      "example": "I'll finish the draft by EOD.",
+      "exampleChinese": "我今天下班前完成草稿。",
+      "smallEligible": false,
+      "tags": [
+        "email"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "humor_0001",
+      "english": "That sounded better in my head.",
+      "chinese": "这句话在我脑子里听起来更好。",
+      "category": "humor",
+      "difficulty": "B1",
+      "phrase": "in my head",
+      "phraseMeaning": "在脑子里/想象中",
+      "example": "The joke sounded better in my head.",
+      "exampleChinese": "这个笑话在我脑子里更好笑。",
+      "smallEligible": true,
+      "tags": [
+        "light"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "humor_0002",
+      "english": "My brain is buffering.",
+      "chinese": "我的脑子正在加载中。",
+      "category": "humor",
+      "difficulty": "A2",
+      "phrase": "is buffering",
+      "phraseMeaning": "正在缓冲/卡顿",
+      "example": "Give me a second — my brain is buffering.",
+      "exampleChinese": "等我一下，脑子还在加载。",
+      "smallEligible": true,
+      "tags": [
+        "light"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "humor_0003",
+      "english": "I brought snacks and mild optimism.",
+      "chinese": "我带了零食和一点点乐观。",
+      "category": "humor",
+      "difficulty": "B1",
+      "phrase": "mild optimism",
+      "phraseMeaning": "温和的乐观",
+      "example": "I showed up with mild optimism.",
+      "exampleChinese": "我带着一点点乐观来了。",
+      "smallEligible": false,
+      "tags": [
+        "light"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "humor_0004",
+      "english": "Please hold for a better answer.",
+      "chinese": "请稍候，更好的回答加载中。",
+      "category": "humor",
+      "difficulty": "A2",
+      "phrase": "please hold",
+      "phraseMeaning": "请稍等（电话用语）",
+      "example": "Please hold while I think.",
+      "exampleChinese": "请稍等，我再想想。",
+      "smallEligible": true,
+      "tags": [
+        "light"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "humor_0005",
+      "english": "I am professionally winging it.",
+      "chinese": "我正在专业地即兴发挥。",
+      "category": "humor",
+      "difficulty": "B2",
+      "phrase": "winging it",
+      "phraseMeaning": "临场发挥；瞎摸索着做",
+      "example": "Honestly, I'm just winging it.",
+      "exampleChinese": "说实话，我就是在临场发挥。",
+      "smallEligible": true,
+      "tags": [
+        "work",
+        "light"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "action_0001",
+      "english": "Start with the next small thing.",
+      "chinese": "从下一件小事开始。",
+      "category": "action",
+      "difficulty": "A2",
+      "phrase": "start with",
+      "phraseMeaning": "从…开始",
+      "example": "Start with one email.",
+      "exampleChinese": "从一封邮件开始。",
+      "smallEligible": true,
+      "tags": [
+        "focus"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "action_0002",
+      "english": "Done is kinder than perfect.",
+      "chinese": "完成比完美更温柔。",
+      "category": "action",
+      "difficulty": "B1",
+      "phrase": "done is better",
+      "phraseMeaning": "完成优于完美（变体表达）",
+      "example": "Ship it — done is kinder than perfect.",
+      "exampleChinese": "先发出去吧，完成比完美更温柔。",
+      "smallEligible": true,
+      "tags": [
+        "focus"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "action_0003",
+      "english": "Move the needle a little.",
+      "chinese": "把进度往前推一点点。",
+      "category": "action",
+      "difficulty": "B2",
+      "phrase": "move the needle",
+      "phraseMeaning": "推动进展；产生实质影响",
+      "example": "Even a small change can move the needle.",
+      "exampleChinese": "哪怕小改动也能推动进展。",
+      "smallEligible": true,
+      "tags": [
+        "work"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "action_0004",
+      "english": "Put the hard thing first.",
+      "chinese": "先做难的那件事。",
+      "category": "action",
+      "difficulty": "A2",
+      "phrase": "put ... first",
+      "phraseMeaning": "把…放在优先",
+      "example": "I put the hard thing first today.",
+      "exampleChinese": "我今天先做难的。",
+      "smallEligible": true,
+      "tags": [
+        "focus"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "action_0005",
+      "english": "Clear the smallest blocker.",
+      "chinese": "先清掉最小的那个障碍。",
+      "category": "action",
+      "difficulty": "B1",
+      "phrase": "clear the blocker",
+      "phraseMeaning": "清除阻碍",
+      "example": "Let's clear the smallest blocker first.",
+      "exampleChinese": "我们先清掉最小的阻碍。",
+      "smallEligible": true,
+      "tags": [
+        "work"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "action_0006",
+      "english": "Leave yourself a softer landing.",
+      "chinese": "给自己留一个更软的着陆点。",
+      "category": "action",
+      "difficulty": "B2",
+      "phrase": "softer landing",
+      "phraseMeaning": "更缓和的收尾/着陆",
+      "example": "Plan a softer landing for Friday.",
+      "exampleChinese": "给周五安排一个更松的收尾。",
+      "smallEligible": false,
+      "tags": [
+        "pacing"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "night_0001",
+      "english": "Tomorrow can hold the rest.",
+      "chinese": "剩下的，可以交给明天。",
+      "category": "night",
+      "difficulty": "A2",
+      "phrase": "hold the rest",
+      "phraseMeaning": "承接剩余的部分",
+      "example": "Let tomorrow hold the rest.",
+      "exampleChinese": "让明天承接剩下的吧。",
+      "smallEligible": true,
+      "tags": [
+        "evening"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "night_0002",
+      "english": "Close the laptop kindly.",
+      "chinese": "温柔地合上电脑。",
+      "category": "night",
+      "difficulty": "A2",
+      "phrase": "close the laptop",
+      "phraseMeaning": "合上笔记本电脑",
+      "example": "It's late — close the laptop kindly.",
+      "exampleChinese": "不早了，温柔地合上电脑吧。",
+      "smallEligible": true,
+      "tags": [
+        "evening"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "night_0003",
+      "english": "The day doesn't need a perfect ending.",
+      "chinese": "这一天不需要一个完美的结尾。",
+      "category": "night",
+      "difficulty": "B1",
+      "phrase": "perfect ending",
+      "phraseMeaning": "完美结局",
+      "example": "Today doesn't need a perfect ending.",
+      "exampleChinese": "今天不必有完美结局。",
+      "smallEligible": false,
+      "tags": [
+        "evening"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "night_0004",
+      "english": "Dim the lights on your to-do list.",
+      "chinese": "把待办清单的灯调暗一点。",
+      "category": "night",
+      "difficulty": "B1",
+      "phrase": "to-do list",
+      "phraseMeaning": "待办清单",
+      "example": "Dim the lights on your to-do list tonight.",
+      "exampleChinese": "今晚把待办的灯调暗一点。",
+      "smallEligible": false,
+      "tags": [
+        "evening"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "night_0005",
+      "english": "Sleep is also progress.",
+      "chinese": "睡眠也是一种进展。",
+      "category": "night",
+      "difficulty": "A2",
+      "phrase": "is also progress",
+      "phraseMeaning": "也是进展",
+      "example": "Remember: sleep is also progress.",
+      "exampleChinese": "记住：睡觉也是进展。",
+      "smallEligible": true,
+      "tags": [
+        "rest"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "reflection_0001",
+      "english": "Not every answer needs to be immediate.",
+      "chinese": "不是每个答案都需要立刻出现。",
+      "category": "reflection",
+      "difficulty": "B1",
+      "phrase": "needs to be immediate",
+      "phraseMeaning": "需要立刻发生",
+      "example": "Not every reply needs to be immediate.",
+      "exampleChinese": "不是每条回复都要立刻发出。",
+      "smallEligible": false,
+      "tags": [
+        "think"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "reflection_0002",
+      "english": "Clarity often arrives after patience.",
+      "chinese": "清晰常常在耐心之后到来。",
+      "category": "reflection",
+      "difficulty": "B2",
+      "phrase": "arrives after",
+      "phraseMeaning": "在…之后到来",
+      "example": "Clarity often arrives after a walk.",
+      "exampleChinese": "清晰常常在散完步后到来。",
+      "smallEligible": false,
+      "tags": [
+        "think"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "reflection_0003",
+      "english": "Notice what you return to.",
+      "chinese": "留意你总会回到的那些事。",
+      "category": "reflection",
+      "difficulty": "B1",
+      "phrase": "return to",
+      "phraseMeaning": "回到；反复去做",
+      "example": "Notice what you return to after stress.",
+      "exampleChinese": "留意压力过后你会回到什么。",
+      "smallEligible": true,
+      "tags": [
+        "think"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "comfort_0008",
+      "english": "You're doing better than your doubt suggests.",
+      "chinese": "你比心里的怀疑表现得更好。",
+      "category": "comfort",
+      "difficulty": "B2",
+      "phrase": "better than",
+      "phraseMeaning": "比…更好",
+      "example": "You're doing better than you think.",
+      "exampleChinese": "你比自己想的更好。",
+      "smallEligible": false,
+      "tags": [
+        "gentle"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "daily_0009",
+      "english": "Could you say that another way?",
+      "chinese": "你能换个说法吗？",
+      "category": "daily",
+      "difficulty": "A2",
+      "phrase": "another way",
+      "phraseMeaning": "另一种方式",
+      "example": "Could you explain it another way?",
+      "exampleChinese": "你能换种方式解释吗？",
+      "smallEligible": true,
+      "tags": [
+        "polite"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "daily_0010",
+      "english": "I'm still catching up.",
+      "chinese": "我还在努力赶上。",
+      "category": "daily",
+      "difficulty": "A2",
+      "phrase": "catching up",
+      "phraseMeaning": "赶上进度",
+      "example": "I'm still catching up on email.",
+      "exampleChinese": "我邮件还在补。",
+      "smallEligible": true,
+      "tags": [
+        "everyday"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "work_0007",
+      "english": "Let's park this for later.",
+      "chinese": "这件事我们先放一放。",
+      "category": "work",
+      "difficulty": "B1",
+      "phrase": "park this",
+      "phraseMeaning": "暂时搁置",
+      "example": "Let's park this for the next meeting.",
+      "exampleChinese": "这件事放到下次会再谈。",
+      "smallEligible": true,
+      "tags": [
+        "meeting"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "work_0008",
+      "english": "I'll need a bit more context.",
+      "chinese": "我还需要多一点背景信息。",
+      "category": "work",
+      "difficulty": "B1",
+      "phrase": "a bit more context",
+      "phraseMeaning": "多一点上下文/背景",
+      "example": "Before I decide, I'll need a bit more context.",
+      "exampleChinese": "做决定前我还需要多一点背景。",
+      "smallEligible": false,
+      "tags": [
+        "meeting"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "action_0007",
+      "english": "Five focused minutes still matter.",
+      "chinese": "专注的五分钟依然重要。",
+      "category": "action",
+      "difficulty": "A2",
+      "phrase": "still matter",
+      "phraseMeaning": "依然重要",
+      "example": "Five focused minutes still matter.",
+      "exampleChinese": "专注五分钟也重要。",
+      "smallEligible": true,
+      "tags": [
+        "focus"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "night_0006",
+      "english": "Leave some quiet for yourself.",
+      "chinese": "给自己留一点安静。",
+      "category": "night",
+      "difficulty": "A2",
+      "phrase": "leave some quiet",
+      "phraseMeaning": "留一点安静",
+      "example": "Leave some quiet for yourself tonight.",
+      "exampleChinese": "今晚给自己留一点安静。",
+      "smallEligible": true,
+      "tags": [
+        "evening"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "reflection_0004",
+      "english": "What you practice becomes easier to reach.",
+      "chinese": "你练习的东西，会变得更容易触及。",
+      "category": "reflection",
+      "difficulty": "B2",
+      "phrase": "becomes easier",
+      "phraseMeaning": "变得更容易",
+      "example": "What you practice becomes easier over time.",
+      "exampleChinese": "你练习的东西会随时间变容易。",
+      "smallEligible": false,
+      "tags": [
+        "think"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "humor_0006",
+      "english": "This meeting could have been a nap.",
+      "chinese": "这场会本来可以是一场小睡。",
+      "category": "humor",
+      "difficulty": "B1",
+      "phrase": "could have been",
+      "phraseMeaning": "本可以是（虚拟语气）",
+      "example": "This email could have been a sentence.",
+      "exampleChinese": "这封邮件本来可以是一句话。",
+      "smallEligible": false,
+      "tags": [
+        "work",
+        "light"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "comfort_0009",
+      "english": "You can put the day down now.",
+      "chinese": "你现在可以把这一天放下了。",
+      "category": "comfort",
+      "difficulty": "A2",
+      "phrase": "put ... down",
+      "phraseMeaning": "放下",
+      "example": "You can put the day down now.",
+      "exampleChinese": "你现在可以把这一天放下了。",
+      "smallEligible": true,
+      "tags": [
+        "evening",
+        "gentle"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "daily_online_0001",
+      "english": "I'll send a quick note after lunch.",
+      "chinese": "午饭后我发一条简短消息。",
+      "category": "daily",
+      "difficulty": "A2",
+      "phrase": "after lunch",
+      "phraseMeaning": "午饭后",
+      "example": "Let's talk after lunch.",
+      "exampleChinese": "午饭后再聊。",
+      "smallEligible": true,
+      "tags": [
+        "online",
+        "everyday"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "work_online_0001",
+      "english": "Let's align on the goal before we start.",
+      "chinese": "开始前先对齐目标。",
+      "category": "work",
+      "difficulty": "B1",
+      "phrase": "align on",
+      "phraseMeaning": "在…上对齐/达成一致",
+      "example": "Can we align on the timeline?",
+      "exampleChinese": "我们能对齐一下时间线吗？",
+      "smallEligible": false,
+      "tags": [
+        "online",
+        "meeting"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    },
+    {
+      "id": "comfort_online_0001",
+      "english": "You can put the phone down for a minute.",
+      "chinese": "你可以先把手机放下哪怕一分钟。",
+      "category": "comfort",
+      "difficulty": "A2",
+      "phrase": "put ... down",
+      "phraseMeaning": "放下",
+      "example": "Put the phone down and breathe.",
+      "exampleChinese": "放下手机，深呼吸一下。",
+      "smallEligible": true,
+      "tags": [
+        "online",
+        "gentle"
+      ],
+      "sourceType": "original",
+      "contentVersion": 2
+    }
+  ]
+}
